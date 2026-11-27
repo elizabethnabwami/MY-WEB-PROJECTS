@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  margin: 0;
+  padding: 24px 12px;
+}
+
+h1 {
+  text-align: center;
+  margin: 0;
+  color: #0f4c5c;
+}
+
+.subtitle {
+  text-align: center;
+  margin: 6px 0 20px;
+  color: #475569;
+}
+
+table {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+caption {
+  caption-side: bottom;
+  padding: 10px;
+  font-style: italic;
+  color: #64748b;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 14px 10px;
+  text-align: center;
+}
+
+thead th {
+  background-color: #0f4c5c;
+  color: white;
+}
+
+tbody th {
+  background-color: #e2e8f0;
+  white-space: nowrap;
+}
+
+.break td {
+  background-color: #fef3c7;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.web    { background-color: #dbeafe; }
+.prog   { background-color: #dcfce7; }
+.net    { background-color: #ede9fe; }
+.math   { background-color: #ffedd5; }
+.arch   { background-color: #fce7f3; }
+.ethics { background-color: #e0f2fe; }
+.free   { background-color: #fef9c3; }
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0;
+}
+
+.legend li {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  border: 1px solid #cbd5e1;
+}
+
+@media (max-width: 600px) {
+  table { font-size: 0.8rem; }
+  th, td { padding: 8px 4px; }
+}
